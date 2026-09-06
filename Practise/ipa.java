@@ -13,12 +13,18 @@ public class ipa {
         // String a = "hi there is    this value";
         // System.out.println(a.length());
 
-        String a = "NAMIT";
-        String b = "namit";
-        System.out.println(a.equals(
-            b
-        ));
-        System.out.println(a.equalsIgnoreCase(b));
+        // String a = "NAMIT";
+        // String b = "namit";
+        // System.out.println(a.equals(
+        //     b
+        // ));
+        // System.out.println(a.equalsIgnoreCase(b));
+
+        char ch = 'a';
+        char ch1 = 'A';
+        System.out.println((int) ch +" "+ (int) ch1);
+
+
 
         
 
