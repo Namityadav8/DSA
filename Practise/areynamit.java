@@ -8,7 +8,7 @@ public class areynamit {
         Scanner sc = new Scanner(System.in);
 
         int a[][] = new int[2][3];
-
+        
         
 
 
